@@ -1,0 +1,88 @@
+{
+ "scope": "flow",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "Today I woke up feeling anxious and overwhelmed.",
+   "headline": "Woke up anxious? Start here.",
+   "paywall_opens_on": "Feel steadier, a few minutes every morning.",
+   "note": "one minute of box breathing with your bowl, before any price; the paywall leads with your review, 4.9 stars and 125,000 therapists"
+  },
+  {
+   "channel": "Meta",
+   "ad": "3 things that have actually helped me improve my sleep quality as a lifelong insomniac.",
+   "headline": "Fall asleep, and stay asleep.",
+   "paywall_opens_on": "Sleep better from tonight. Free for 7 days.",
+   "note": "tonight’s wind-down with LA1: Calm. Sleep and a bedtime reminder, before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "Stuck in fight-or-flight? Reset it in 12 days.",
+   "headline": "Stuck in fight-or-flight? Reset it in 12 days.",
+   "paywall_opens_on": "Your 12 days are free. Plus keeps you going after.",
+   "note": "join the Nervous System Reset and Day 1 opens today, before any price"
+  }
+ ],
+ "prices": {
+  "yearly": "$59.99",
+  "monthly": "$9.99",
+  "trial": "7 days",
+  "source": "App Store listing (US) for the prices; their paywall for the 7-day trial"
+ },
+ "today": {
+  "text": "every install, whatever ad it came from, opens on a quote and “Join 35 Million People”, then 25 steps and nine questions, then one $59.99 paywall, before any meditation",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "How are you feeling right now?",
+  "What keeps you up at night?",
+  "When would you like to practice?"
+ ],
+ "paywall": {
+  "headline": "We’ll remind you 2 days before your trial ends",
+  "uses_answers": false
+ },
+ "rebuild": "each Meta ad opens its own first launch: the ad’s words first, one question, a first practice before the price, a paywall that names what they came for, and the $9.99 month once on Skip",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the feeling the ad named",
+   "screen": "Arrive",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "One question, not nine",
+   "screen": "One question",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 3,
+   "title": "A first practice before the price",
+   "screen": "First win",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "Use the answers on the paywall",
+   "screen": "Paywall",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 5,
+   "title": "Show $59.99 as $5.00 a month, and catch the Skip",
+   "screen": "If they skip",
+   "outcome": "ARPU +5–10%"
+  }
+ ],
+ "outcome": {
+  "trials_and_purchases": "+10–20%",
+  "arpu": "+5–10%"
+ },
+ "languages": [
+  "en",
+  "es",
+  "pt"
+ ],
+ "liveUrl": "https://eddieatadapty.github.io/insighttimer-flow-rebuild/"
+}
